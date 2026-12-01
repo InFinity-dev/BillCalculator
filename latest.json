@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "repository": "InFinity-dev/BillCalculator",
-  "collected_at": "2026-11-30T08:28:53.889294Z",
-  "date_kst": "2026-11-30",
+  "collected_at": "2026-12-01T16:09:28.753160Z",
+  "date_kst": "2026-12-02",
   "totals": {
-    "installer_downloads": 25,
-    "installer_daily_change": 0,
+    "installer_downloads": 26,
+    "installer_daily_change": 1,
     "support_downloads": 7,
     "support_daily_change": 0
   },
@@ -16,11 +16,11 @@
       "published_at": "2026-11-20T14:17:08Z",
       "name": "BillCalculator-1.0.5-macOS-arm64.dmg",
       "kind": "installer",
-      "download_count": 1,
+      "download_count": 2,
       "size": 137305722,
       "browser_download_url": "https://github.com/InFinity-dev/BillCalculator/releases/download/v1.0.5/BillCalculator-1.0.5-macOS-arm64.dmg",
       "previous_download_count": 1,
-      "daily_change": 0
+      "daily_change": 1
     },
     {
       "tag": "v1.0.5",
