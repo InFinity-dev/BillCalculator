@@ -17,39 +17,38 @@
     <text x="64" y="243.0" text-anchor="end" font-size="12" fill="#64748b">3</text>
     <line x1="76" y1="280.0" x2="924" y2="280.0" stroke="#e8edf5" stroke-width="1"/>
     <text x="64" y="285.0" text-anchor="end" font-size="12" fill="#64748b">0</text>
-    <circle cx="93.7" cy="280" r="3" fill="#315fba"/>
-    <text x="93.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-13</text>
-    <rect x="118.8" y="163.7" width="20.5" height="116.3" rx="4" fill="#315fba"/>
-    <circle cx="164.3" cy="280" r="3" fill="#315fba"/>
-    <circle cx="199.7" cy="280" r="3" fill="#315fba"/>
-    <text x="199.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-16</text>
-    <circle cx="235.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="270.3" cy="280" r="3" fill="#315fba"/>
-    <circle cx="305.7" cy="280" r="3" fill="#315fba"/>
-    <text x="305.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-19</text>
-    <circle cx="341.0" cy="280" r="3" fill="#315fba"/>
-    <rect x="366.1" y="112.0" width="20.5" height="168.0" rx="4" fill="#315fba"/>
-    <circle cx="411.7" cy="280" r="3" fill="#315fba"/>
-    <text x="411.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-22</text>
-    <circle cx="447.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="482.3" cy="280" r="3" fill="#315fba"/>
-    <circle cx="517.7" cy="280" r="3" fill="#315fba"/>
-    <text x="517.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-25</text>
-    <circle cx="553.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="588.3" cy="280" r="3" fill="#315fba"/>
-    <circle cx="623.7" cy="280" r="3" fill="#315fba"/>
-    <text x="623.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-28</text>
-    <circle cx="659.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="694.3" cy="280" r="3" fill="#315fba"/>
-    <rect x="719.4" y="267.1" width="20.5" height="12.9" rx="4" fill="#315fba"/>
-    <text x="729.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">12-02</text>
-    <circle cx="765.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="800.3" cy="280" r="3" fill="#315fba"/>
-    <circle cx="835.7" cy="280" r="3" fill="#315fba"/>
-    <text x="835.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">12-05</text>
-    <circle cx="871.0" cy="280" r="3" fill="#315fba"/>
-    <circle cx="906.3" cy="280" r="3" fill="#315fba"/>
-    <text x="906.3" y="304" text-anchor="middle" font-size="12" fill="#64748b">12-07</text>
+    <circle cx="93.0" cy="280" r="3" fill="#315fba"/>
+    <text x="93.0" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-13</text>
+    <rect x="117.0" y="163.7" width="19.7" height="116.3" rx="4" fill="#315fba"/>
+    <circle cx="160.8" cy="280" r="3" fill="#315fba"/>
+    <circle cx="194.7" cy="280" r="3" fill="#315fba"/>
+    <circle cx="228.6" cy="280" r="3" fill="#315fba"/>
+    <text x="228.6" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-17</text>
+    <circle cx="262.6" cy="280" r="3" fill="#315fba"/>
+    <circle cx="296.5" cy="280" r="3" fill="#315fba"/>
+    <circle cx="330.4" cy="280" r="3" fill="#315fba"/>
+    <rect x="354.5" y="112.0" width="19.7" height="168.0" rx="4" fill="#315fba"/>
+    <text x="364.3" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-21</text>
+    <circle cx="398.2" cy="280" r="3" fill="#315fba"/>
+    <circle cx="432.2" cy="280" r="3" fill="#315fba"/>
+    <circle cx="466.1" cy="280" r="3" fill="#315fba"/>
+    <circle cx="500.0" cy="280" r="3" fill="#315fba"/>
+    <text x="500.0" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-25</text>
+    <circle cx="533.9" cy="280" r="3" fill="#315fba"/>
+    <circle cx="567.8" cy="280" r="3" fill="#315fba"/>
+    <circle cx="601.8" cy="280" r="3" fill="#315fba"/>
+    <circle cx="635.7" cy="280" r="3" fill="#315fba"/>
+    <text x="635.7" y="304" text-anchor="middle" font-size="12" fill="#64748b">11-29</text>
+    <circle cx="669.6" cy="280" r="3" fill="#315fba"/>
+    <rect x="693.7" y="267.1" width="19.7" height="12.9" rx="4" fill="#315fba"/>
+    <circle cx="737.4" cy="280" r="3" fill="#315fba"/>
+    <circle cx="771.4" cy="280" r="3" fill="#315fba"/>
+    <text x="771.4" y="304" text-anchor="middle" font-size="12" fill="#64748b">12-04</text>
+    <circle cx="805.3" cy="280" r="3" fill="#315fba"/>
+    <circle cx="839.2" cy="280" r="3" fill="#315fba"/>
+    <circle cx="873.1" cy="280" r="3" fill="#315fba"/>
+    <circle cx="907.0" cy="280" r="3" fill="#315fba"/>
+    <text x="907.0" y="304" text-anchor="middle" font-size="12" fill="#64748b">12-08</text>
     <text x="40" y="374" font-size="14" font-weight="600" fill="#334155">누적 설치 파일 다운로드</text>
     <text x="924" y="374" text-anchor="end" font-size="22" font-weight="700" fill="#315fba">26회</text>
     <line x1="76" y1="398.0" x2="924" y2="398.0" stroke="#e8edf5" stroke-width="1"/>
@@ -60,31 +59,32 @@
     <text x="64" y="503.0" text-anchor="end" font-size="12" fill="#64748b">9</text>
     <line x1="76" y1="548.0" x2="924" y2="548.0" stroke="#e8edf5" stroke-width="1"/>
     <text x="64" y="553.0" text-anchor="end" font-size="12" fill="#64748b">0</text>
-    <polyline points="93.7,530.7 129.0,478.8 164.3,478.8 199.7,478.8 235.0,478.8 270.3,478.8 305.7,478.8 341.0,478.8 376.3,403.8 411.7,403.8 447.0,403.8 482.3,403.8 517.7,403.8 553.0,403.8 588.3,403.8 623.7,403.8 659.0,403.8 694.3,403.8 729.7,398.0 765.0,398.0 800.3,398.0 835.7,398.0 871.0,398.0 906.3,398.0" fill="none" stroke="#16a085" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="93.7" cy="530.7" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="129.0" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="164.3" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="199.7" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="235.0" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="270.3" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="305.7" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="341.0" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="376.3" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="411.7" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="447.0" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="482.3" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="517.7" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="553.0" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="588.3" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="623.7" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="659.0" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="694.3" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="729.7" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="765.0" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="800.3" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="835.7" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="871.0" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
-    <circle cx="906.3" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <polyline points="93.0,530.7 126.9,478.8 160.8,478.8 194.7,478.8 228.6,478.8 262.6,478.8 296.5,478.8 330.4,478.8 364.3,403.8 398.2,403.8 432.2,403.8 466.1,403.8 500.0,403.8 533.9,403.8 567.8,403.8 601.8,403.8 635.7,403.8 669.6,403.8 703.5,398.0 737.4,398.0 771.4,398.0 805.3,398.0 839.2,398.0 873.1,398.0 907.0,398.0" fill="none" stroke="#16a085" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="93.0" cy="530.7" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="126.9" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="160.8" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="194.7" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="228.6" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="262.6" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="296.5" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="330.4" cy="478.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="364.3" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="398.2" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="432.2" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="466.1" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="500.0" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="533.9" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="567.8" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="601.8" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="635.7" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="669.6" cy="403.8" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="703.5" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="737.4" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="771.4" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="805.3" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="839.2" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="873.1" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
+    <circle cx="907.0" cy="398.0" r="5" fill="#ffffff" stroke="#16a085" stroke-width="3"/>
     <text x="40" y="590" font-size="12" fill="#64748b">첫 수집일은 과거 일간 값을 알 수 없어 기준선으로 표시합니다.</text>
   </g>
 </svg>
